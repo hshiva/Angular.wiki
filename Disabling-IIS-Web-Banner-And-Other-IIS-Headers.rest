@@ -6,13 +6,13 @@
 
 <system.webserver>
  <httpProtocol>
-  <customerHeaders>
+  <customHeaders>
     <remove name ="X-Powered-By" />
     <remove name ="X-AspNet-Version" />
     <remove name ="X-AspNetMvc-Version" />
     <remove name ="server" />
     <remove name ="" />
     <clear />
-  </customerHeaders>
+  </customHeaders>
  </httpProtocol>
 </system.webserver>
