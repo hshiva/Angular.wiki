@@ -3,7 +3,7 @@
 </system.web>
 
 --------------------------
-
+=>remove web server IIS version information from request banner header
 <system.webserver>
  <httpProtocol>
   <customerHeaders>
