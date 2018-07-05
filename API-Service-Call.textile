@@ -9,6 +9,12 @@ var baseRequest = new BaseRequest(_accessTokenResponse.AccessToken, uriBuilder.T
             response = new Retry<HttpResponseMessage>().RetryWithDelay(_adServiceClient.SaveAnalyticalDataTransfer(analyticalDataContract, baseRequest, HttpMethod.Post));
             return response;
 }
+------------------------
+--GET
+var query = HttpUtility.ParseQueryString(uriBuilder.Query);
+            query["IdBundle"] =Convert.ToString(filterCriterias.IdBundle);
+            query["TakeAllbundle"] = Convert.ToString(filterCriterias.TakeAllbundle);
+ uriBuilder.Query = query.ToString();
 
 
 -------------------------
