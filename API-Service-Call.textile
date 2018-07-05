@@ -19,7 +19,7 @@ public BaseRequest(string authorization, string baseUrl, string contentType)
             ContentType = contentType;
             Validate();
         }
----------------------
+---------------------------
 
 private void Validate()
         {
