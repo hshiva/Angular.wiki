@@ -1,0 +1,19 @@
+Welcome to the Angular wiki!
+Angular Setup
+
+
+tslint.json 
+
+packages: {
+      app: {
+        defaultExtension: 'js',
+        meta: {
+          './*.js': {
+            loader: 'systemjs-angular-loader.js'
+          }
+        }
+      },
+      rxjs: {
+        defaultExtension: 'js'
+      }
+    }
