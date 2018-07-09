@@ -2,7 +2,7 @@ Welcome to the Angular wiki!
 Angular Setup
 
 
-tslint.json 
+tslint.json  file
 
 packages: {
       app: {
