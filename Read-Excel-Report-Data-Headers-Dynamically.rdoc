@@ -1,3 +1,6 @@
+// excelreader=  new ExcelReader();
+//excelReportDataTable =excelreader.ExcelDataTable; 
+
 public Dictionary<string, int> GetReportColunmNamesWithIndex(DataRowCollection excelReportDataTable,
             string firstColunmName)
         {
