@@ -1,5 +1,20 @@
 
 
+public static TransactionScope CreateTransactionScope()
+{
+ TimeSpan timeout = new TimeSpan(0,0,0,600);
+ string transactionScopeTimeout = ConfigurationManager.AppSettings["TranscationScopeTimeout"];
+ if(!string.IsNullOrEmpty(transactionScopeTimeout) && Convert.ToInt32(transactionScopeTimeout)>0)
+ {
+  timeout = new TimeSpane(0,0,0,Convert.ToInt32(transactionScopeTimeout))
+ }
+ return CreateTransactionScope(timeout)
+}
 
-
-TimeSpan timeout = new TimeSpan(0,0,0,600);
+public static CreateTransactionScope(TimeSpan timeout)
+{
+  var transactionOptions = New transactionOption();
+  transactionOptions.IsolationLevel = IsolationLevel.ReadUncommitted;
+  transactionOptions.Timeout = timeout;
+  return new TransactionScope(TransactionScopeOption.Required, transactionOptions);
+}
