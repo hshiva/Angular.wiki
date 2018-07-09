@@ -1,5 +1,3 @@
-
-
 public static TransactionScope CreateTransactionScope()
 {
  TimeSpan timeout = new TimeSpan(0,0,0,600);
