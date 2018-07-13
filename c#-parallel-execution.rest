@@ -1,0 +1,54 @@
+static void Main()
+        {
+         
+            //Approach 1 
+
+            Task<object>[] transactionTasks1 = new Task<object>[3];
+            Parallel.Invoke(
+                () =>
+                {
+                    //Console.WriteLine("Begin first task...");
+                    transactionTasks1[0] = (Task<object>)GetLongestWord();
+                }, // close first Action
+
+                () =>
+                {
+                    //Console.WriteLine("Begin second task...");
+                    transactionTasks1[1] = (Task<object>)GetMostCommonWords();
+                }, //close second Action
+
+                () =>
+                {
+                    //Console.WriteLine("Begin third task...");
+                    transactionTasks1[2] = (Task<object>)GetCountForWord();
+                } //close third Action
+                ); //close parallel.invoke
+
+
+           //Approach 2
+
+            Task<object>[] transactionTasks = new Task<object>[3];
+            transactionTasks[0] = Task<object>.Factory.StartNew(() => GetLongestWord());
+            transactionTasks[1] = Task<object>.Factory.StartNew(() => GetMostCommonWords());
+            transactionTasks[2] = Task<object>.Factory.StartNew(() => GetCountForWord());
+            Task.WaitAll(transactionTasks);
+            Console.WriteLine("Returned from Parallel.Invoke");
+
+            Console.WriteLine("Press any key to exit");
+            Console.ReadKey();
+        }
+
+
+   private static object GetCountForWord()
+        {
+            Console.WriteLine("Begin first task...");
+
+            for (int i = 100; i < 150; i++)
+            {
+                Console.WriteLine("Task 3 -- The count {0}", i);
+
+            }
+            Thread.SpinWait(10000);
+            return null;
+        }
+
