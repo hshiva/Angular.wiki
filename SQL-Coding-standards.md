@@ -12,3 +12,7 @@
         DROP  PROCEDURE  [dbo].[SpName]
      END
     GO
+
+
+
+- GRANT EXECUTE ON [dbo].[SpName] To [tct_execsp]
