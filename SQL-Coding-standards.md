@@ -18,3 +18,4 @@
 
 
 - GRANT EXECUTE ON [dbo].[SpName] To [tct_execsp]
+   tct_execsp - schema name
