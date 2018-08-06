@@ -18,7 +18,7 @@ WITH (MEMROY_OPTIMIZED =ON , DURABILITY= SCHEMA_AND_DATA)
 
 Create TRIGGER [TRGA_student]
 ON [student]
-WITH NATIVE_COMPILATION,SCHEMABINDING
+WITH NATIVE_COMPILATION,SCHEMABINDING ---- inmemory
 AFTER INSERT,UPDATE,DELETE
 AS BEGING ATOMIC WITH
 (
@@ -51,7 +51,7 @@ select @idInsert = id ,@startDateTime =startDate,
 INSERT  Student_Histo(
 id,name,
 )select id ,name,.... from inserted
---action "i"
+--action "u"
 END
 
 --Deleted 
@@ -62,5 +62,5 @@ select @idInsert = id ,@startDateTime =startDate,
 INSERT  Student_Histo(
 id,name,
 )select id ,name,.... from deleted
---action "i"
+--action "d"
 END
