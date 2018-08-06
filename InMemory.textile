@@ -1,11 +1,12 @@
-## Table script
+##Table script
 
 Create Table student
 (
 id int ,name char(50),updatedBy char(100),lastUpdate datetime ,startDate DateTime
 ) WITH (MEMROY_OPTIMIZED =ON , DURABILITY= SCHEMA_AND_DATA)
 Go
-##histo Table 
+
+##Histo Table 
 
 Create Table Student_Histo
 (
