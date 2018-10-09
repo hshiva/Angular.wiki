@@ -5,11 +5,11 @@ Modify - package.json
 Under "dependencies"
 Add - "js-htmlencode": "^0.3.0",
 
-declare 
+Declare 
 * var htmlEncode = require('js-htmlencode').htmlEncode;
 * var htmlDecod e = require('js-htmlencode').htmlDecode;
 
-//Use 
+Use 
 * htmlEncode(data);
 * htmlDecode(data);
 
