@@ -10,8 +10,8 @@ declare
 * var htmlDecod e = require('js-htmlencode').htmlDecode;
 
 //Using 
-htmlEncode(data);
-htmlDecode(data);
+* htmlEncode(data);
+* htmlDecode(data);
 
 
 https://www.npmjs.com/package/js-htmlencode
