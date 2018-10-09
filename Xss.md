@@ -9,7 +9,7 @@ declare
 * var htmlEncode = require('js-htmlencode').htmlEncode;
 * var htmlDecod e = require('js-htmlencode').htmlDecode;
 
-//Using 
+//Use 
 * htmlEncode(data);
 * htmlDecode(data);
 
