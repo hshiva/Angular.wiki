@@ -1,7 +1,7 @@
 #Client Side Xss (nodejs)
 * npm install js-htmlencode
 or 
-Modify - package.json 
+* Modify - package.json 
 Under "dependencies"
 Add - "js-htmlencode": "^0.3.0",
 
