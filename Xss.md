@@ -13,6 +13,7 @@ Use
 * htmlEncode(data);
 * htmlDecode(data);
 
+#
 var htmlEncode = require('js-htmlencode').htmlEncode;
 var htmlDecode = require('js-htmlencode').htmlDecode;
  
