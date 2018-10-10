@@ -13,5 +13,24 @@ Use
 * htmlEncode(data);
 * htmlDecode(data);
 
+var htmlEncode = require('js-htmlencode').htmlEncode;
+var htmlDecode = require('js-htmlencode').htmlDecode;
+ 
+export class XssHelper{
+
+     XssEncode(value:any):any{
+        if(value!=null){
+            return htmlEncode(value);
+        }
+        return value;
+    }
+     XssDecode(value:any):any{
+        if(value!=null){
+            return htmlDecode(value);
+        }
+        return value;
+    }
+   
+}
 
 https://www.npmjs.com/package/js-htmlencode
