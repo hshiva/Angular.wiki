@@ -35,3 +35,33 @@ export class XssHelper{
 }
 
 https://www.npmjs.com/package/js-htmlencode
+
+
+
+other way of using '
+
+external load 
+import "js-htmlencode";
+
+
+
+import { htmlDecode, htmlEncode } from 'js-htmlencode';
+
+export class XssHelper {
+
+    public static XssEncode(value: any): any {
+        if (value != null) {
+            return htmlEncode(value);
+        }
+        return value;
+    }
+    public static XssDecode(value: any): any {
+        if (value != null) {
+            return htmlDecode(value);
+        }
+        return value;
+    }
+
+}
+
+
