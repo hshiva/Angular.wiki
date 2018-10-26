@@ -1,0 +1,6 @@
+- File search 
+ - Agent Ransack 
+ - Everything 
+- VS code 
+  - TSLint
+  - mssql
