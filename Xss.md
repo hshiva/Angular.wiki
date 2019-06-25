@@ -78,6 +78,7 @@ package.json
 }
 
 Class file :
+
 import * as _ from "underscore";
 
 _.escape("<script>alert('hi"</script>") 
