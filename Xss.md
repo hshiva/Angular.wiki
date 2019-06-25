@@ -71,7 +71,8 @@ export class XssHelper {
 **Using UnderscoreJs**
 
 
-package.json 
+package.json
+
 "devDependencies": {
 "@types/underscore": "1.8.7",
 }
