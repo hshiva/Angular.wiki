@@ -1,1 +1,1 @@
-> https://jasmine.github.io/2.0/intro* duction.html
+* https://jasmine.github.io/2.0/introduction.html
