@@ -1,4 +1,6 @@
 #Client Side Xss (nodejs)
+
+**Using hs-Htmlencode**
 * npm install js-htmlencode
 or 
 * Modify - package.json 
@@ -63,5 +65,18 @@ export class XssHelper {
     }
 
 }
+
+------------------------
+**Using UnderscoreJs **
+
+package.json 
+"devDependencies": {
+"@types/underscore": "1.8.7",
+}
+
+Class file :
+import * as _ from "underscore";
+
+_.escape("<script>alert('hi"</script>") 
 
 
