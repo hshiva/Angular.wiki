@@ -1,6 +1,6 @@
 #Client Side Xss (nodejs)
 
-**Using hs-Htmlencode**
+**Using js-Htmlencode**
 * npm install js-htmlencode
 or 
 * Modify - package.json 
@@ -66,9 +66,7 @@ export class XssHelper {
 
 }
 
-------------------------
-**Using UnderscoreJs **
-
+**Using UnderscoreJs**
 package.json 
 "devDependencies": {
 "@types/underscore": "1.8.7",
