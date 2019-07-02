@@ -14,9 +14,9 @@
 
    "sonarlint.connectedMode.servers": [
     {
-        "serverId": "<NAME_OF_THE_SONARQUBE_TOKEN_FROM_STEP_3_ABOVE>",
+        "serverId": "<NAME_OF_THE_SONARQUBE_TOKEN_FROM_STEP_3_ABOVE>", // ex : shivakumara.h 
         "serverUrl": "https://sonar.markit.partners",
-        "token": "<THE_SONARQUBE_TOKEN_FROM_STEP3_ABOVE>"
+        "token": "<THE_SONARQUBE_TOKEN_FROM_STEP3_ABOVE>"  // generated for server id from sonar site - c7a27867c5e3fd61ffd8cf82654b064829d0b141
     }
 ],
 
@@ -24,7 +24,7 @@
 
    "sonarlint.connectedMode.project": {
     "serverId": "<NAME_OF_THE_SONARQUBE_TOKEN_FROM_STEP_3_ABOVE>",
-    "projectKey": "EDM-WebUI"
+    "projectKey": "WebUI" // project key from sonarqube site 
 }
 
 8. Press F1 in VS Code and search for "Update SonarLint binding to SonarQube/SonarCloud". Click it and SonarLint should begin to initialise in VS Code.
@@ -43,7 +43,9 @@ If the above steps haven't worked please compare your settings.json with this ex
     // ...
     // Other VS Code settings here
     // ...
+
     "sonarlint.ls.javaHome": "C:\\Program Files\\Java\\jre1.8.0_211",
+
     "sonarlint.connectedMode.servers": [
         {
             "serverId": "MySonarQubeTokenName",
