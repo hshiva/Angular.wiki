@@ -55,7 +55,7 @@ If the above steps haven't worked please compare your settings.json with this ex
     ],
     "sonarlint.connectedMode.project": {
         "serverId": "MySonarQubeTokenName",
-        "projectKey": "EDM-WebUI"
+        "projectKey": "WebUI"
     }
 }
 
