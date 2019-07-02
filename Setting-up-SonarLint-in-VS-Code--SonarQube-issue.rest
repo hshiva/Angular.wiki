@@ -1,11 +1,17 @@
 **SonarLint VS Code Guide**
 1. Search the Extensions section in VS Code for "SonarLint". Install the SonarLint extension for VS Code.
+
 2. Install the Java Runtime Environment: https://www.oracle.com/technetwork/java/javase/downloads/index.html . Make a note of the install location.
+
 3. Go to: https://sonar.markit.partners/account/security/ . Generate a new SonarQube token for your account. Make a note of the name that you give to the token AND the token itself.
+
 4. Press F1 in VS Code and search for and click: "Preferences: Open Settings (JSON)". This should open settings.json.
+
 5. In settings.json replace the placeholder and add:
    "sonarlint.ls.javaHome": "<PATH_TO_JAVA_INSTALL_LOCATION_FROM_STEP_2_ABOVE>",
+
 6. In settings.json replace the placeholders and add:
+
    "sonarlint.connectedMode.servers": [
     {
         "serverId": "<NAME_OF_THE_SONARQUBE_TOKEN_FROM_STEP_3_ABOVE>",
@@ -13,7 +19,9 @@
         "token": "<THE_SONARQUBE_TOKEN_FROM_STEP3_ABOVE>"
     }
 ],
+
 7. In settings.json replace the placeholders and add:
+
    "sonarlint.connectedMode.project": {
     "serverId": "<NAME_OF_THE_SONARQUBE_TOKEN_FROM_STEP_3_ABOVE>",
     "projectKey": "EDM-WebUI"
@@ -48,3 +56,4 @@ If the above steps haven't worked please compare your settings.json with this ex
         "projectKey": "EDM-WebUI"
     }
 }
+
