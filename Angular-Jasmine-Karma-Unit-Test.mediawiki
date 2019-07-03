@@ -1,0 +1,62 @@
+* https://jasmine.github.io/2.0/introduction.html
+
+1. Spy Events 
+
+private static HandleComboBoxKeyDown(cbxInput: JQuery<HTMLElement>) {
+
+comboBox.input.on("keydown.kendoComboBox", function (e) {
+
+			if (e.keyCode !== 27) { //Escape
+
+				// code 
+
+			}
+
+			if (e.keyCode === 9) {  //TAB
+
+				if (String.IsNullOrEmpty(comboBox.text())) {
+
+					const grid = cbxInput.closest("#SomeKendoGrid").data("kendoGrid");
+					grid.closeCell();
+
+				}
+
+			}
+
+		});
+
+}
+
+Test case : 
+
+ const jQueryContainer = $('<input name="test" />');
+        jQueryContainer.kendoComboBox({ dataSource: [] });
+
+        const e = $.Event('keydown');
+        e.which = 9;
+        Object.defineProperty(e, 'keyCode', {
+            get: () => 9
+        });
+
+        const fakeGrid = {
+            closeCell: () => { }
+        };
+        spyOn(fakeGrid, 'closeCell').and.callThrough();
+
+        spyOn(jQueryContainer, 'closest').and.callFake((id: string) => {
+            if (id === '#SomeKendoGrid') {
+                return {
+                    data: (attributeName) => {
+                        if (attributeName === 'kendoGrid') {
+                            return fakeGrid;
+                        }
+                        return null;
+                    }
+                };
+            }
+            return null;
+        });
+
+        KendoEditors['HandleComboBoxKeyDown'](jQueryContainer);
+        jQueryContainer.data('kendoComboBox').input.trigger(e);
+        expect(fakeGrid.closeCell).toHaveBeenCalledTimes(1);
