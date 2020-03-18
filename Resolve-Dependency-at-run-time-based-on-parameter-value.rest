@@ -1,3 +1,4 @@
+//dotnet core 2.2.0
 1. Create resolver class  using DM.API.DataService.Sql;
  //  Microsoft.Extensions.DependencyInjection  here is 2.2.0
 
@@ -45,9 +46,13 @@ services.AddTransient<IRepositoryResolver, RepositoryResolver>();
 
 3. At controller class implement like below 👍 
 private readonly IRepositoryResolver _repositoryResolver;
-		public ApiEngine(IDbAdoConnect dbAdoConnect, IQueryBuilder queryBuilder, IRepositoryResolver repositoryResolver)
-		{
-			this.dbAdoConnect = dbAdoConnect;
-			this.queryBuilder = queryBuilder;
-			_repositoryResolver = repositoryResolver;
+public ApiEngine(IRepositoryResolver repositoryResolver) {
+		    _repositoryResolver = repositoryResolver;
 		}
+
+4. At  action level pass parameters to resolve the instance .
+Public GetDate(Model) {
+      _repository = _repositoryResolver.GetRepositoryIntance(Model.instanceNameToResolve));
+
+      _repository .Getdate();
+} 
