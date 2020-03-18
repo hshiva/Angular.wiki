@@ -1,0 +1,53 @@
+1. Create resolver class  using DM.API.DataService.Sql;
+ //  Microsoft.Extensions.DependencyInjection  here is 2.2.0
+
+
+namespace EDM.API.Repository.Interface
+{
+	public interface IRepositoryResolver
+	{
+		IRepository GetRepositoryIntance(string name);
+	}
+}
+using EDM.API.Repository.Interface;
+using System;
+using Microsoft.Extensions.DependencyInjection;
+using EDM.API.Domain.Models;
+
+namespace EDM.API.Repository.Implementation
+{
+	public class RepositoryResolver : IRepositoryResolver
+	{
+		private readonly IServiceProvider _serviceProvider;
+		public RepositoryResolver(IServiceProvider serviceProvider)
+		{
+			_serviceProvider = serviceProvider;
+		}
+		public IRepository GetRepositoryIntance(string name)
+		{
+
+			if (name.ToUpper() == DbServerType.SqlServer.ToString().ToUpper())
+			{
+				return _serviceProvider.GetService<SqlAdoConnect>();
+			}
+			else if (name.ToUpper() == DbServerType.MySQL.ToString().ToUpper())
+			{
+				return _serviceProvider.GetService<SqlAdoConnect>();
+			}
+			return  _serviceProvider.GetService<SqlAdoConnect>(); 
+		}
+	}
+}
+
+2.  Register this in startup.cs class 
+
+services.AddTransient<IRepositoryResolver, RepositoryResolver>();
+
+3. At controller class implement like below 👍 
+private readonly IRepositoryResolver _repositoryResolver;
+		public ApiEngine(IDbAdoConnect dbAdoConnect, IQueryBuilder queryBuilder, IRepositoryResolver repositoryResolver)
+		{
+			this.dbAdoConnect = dbAdoConnect;
+			this.queryBuilder = queryBuilder;
+			_repositoryResolver = repositoryResolver;
+		}
