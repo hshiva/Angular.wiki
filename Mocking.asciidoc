@@ -1,0 +1,10 @@
+Mock private properties :
+
+//Arrange
+Rebex.Net.IFtp ftp = Substitute.For<Rebex.Net.IFtp>();
+
+TesterFtpHandler ftpHandler = new TesterFtpHandler();
+
+PrivateObject mftpHandlerObject = new PrivateObject(ftpHandler, new PrivateType(typeof(TesterFtpHandler)));
+
+mftpHandlerObject.SetField("mFtp", ftp);
