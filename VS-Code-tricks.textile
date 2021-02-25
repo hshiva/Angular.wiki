@@ -4,7 +4,7 @@ Setting Json:
     "typescript.updateImportsOnFileMove.enabled": "always",
     "typescript.autoClosingTags": true,
     "html.autoClosingTags": true,
-    "typescript.referencesCodeLens.enabled":true,
+    "typescript.referencesCodeLens.enabled":true, // shift+F12
     "javascript.referencesCodeLens.enabled": true,
     "workbench.editor.openPositioning": "left",
     "workbench.editor.enablePreview": false,
