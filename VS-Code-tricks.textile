@@ -1,0 +1,37 @@
+Setting Json:
+{
+    "window.zoomLevel": 0,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "typescript.autoClosingTags": true,
+    "html.autoClosingTags": true,
+    "typescript.referencesCodeLens.enabled":true,
+    "javascript.referencesCodeLens.enabled": true,
+    "workbench.editor.openPositioning": "left",
+    "workbench.editor.enablePreview": false,
+    "breadcrumbs.enabled": true,
+    "files.autoSave": "off",
+    "terminal.integrated.rendererType": "dom",
+    "sonarlint.ls.javaHome": "C:\\\\Program Files\\\\Java\\\\jdk1.8.0_181",
+    "sonarlint.connectedMode.servers": [
+        {
+            "serverId": "shivakumara.h",
+             //"serverUrl": "https://sonar.markit.partners",
+            "serverUrl": "https://sonar.ihsmarkit.com",
+            "token": "b05d8c242f660fd934ca9682e23a9e28cd3e63ac"
+        }
+    ],
+    "sonarlint.connectedMode.project": {
+        "serverId": "shivakumara.h",
+        "projectKey": "EDM-WebUI"
+    },
+    "terminal.integrated.shell.windows": "C:\\WINDOWS\\System32\\cmd.exe", 
+    //"terminal.integrated.shell.windows": "C:\\Users\\Shivakumara.H\\AppData\\Local\\Programs\\Git\\bin\\bash.exe",
+    //"terminal.integrated.shell.windows": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "git.autofetch": true,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "search.collapseResults": "alwaysCollapse",
+    "debug.inlineValues": true,
+    "html.format.endWithNewline": true,
+    "git.suggestSmartCommit": false,
+    
+}
