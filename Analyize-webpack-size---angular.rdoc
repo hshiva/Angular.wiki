@@ -1,0 +1,21 @@
+https://www.digitalocean.com/community/tutorials/angular-angular-webpack-bundle-analyzer
+
+--package
+npm install --save-dev webpack-bundle-analyzer@4.4.2
+
+-- package.json
+"scripts": {
+  "ng": "ng",
+  "start": "ng serve",
+  "build": "ng build",
+  "build:stats": "ng build --stats-json", // add this
+  "analyze": "webpack-bundle-analyzer dist/stats.json",//add this
+  "watch": "ng build --watch --configuration development",
+  "test": "ng test"
+},
+
+-- run
+npm run build:stats
+-- analyze
+npm run analyze
+
