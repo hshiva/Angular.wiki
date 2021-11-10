@@ -1,0 +1,8 @@
+-- uninstall programs using wmic
+  wmic
+  wmic:root\cli>product get
+  wmic:root\cli>product where "name like '%Crowd%%'"
+  wmic:root\cli>product where name="CrowdStrike Sensor Platform" call uninstall
+  
+  wmic:root\cli>product where name="CrowdStrike Firmware Analysis" call uninstall
+  wmic:root\cli>product where name="CrowdStrike Device Control" call uninstall
