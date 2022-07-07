@@ -8,3 +8,11 @@ TesterFtpHandler ftpHandler = new TesterFtpHandler();
 PrivateObject mftpHandlerObject = new PrivateObject(ftpHandler, new PrivateType(typeof(TesterFtpHandler)));
 
 mftpHandlerObject.SetField("mFtp", ftp);
+
+
+--------------------
+RollOverPlanServices rollOverPlanServices = new RollOverPlanServices()
+Type t = rollOverPlanServices.GetType();
+ var holidaylistObject = t.GetField("holidaylist", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+holidaylistObject.SetValue(rollOverPlanServices, holidays);
+           var cc = holidaylistObject.GetValue(rollOverPlanServices);
